@@ -9,8 +9,9 @@ Like the bird, the system is currently best suited for small/medium size dwellin
 
 This wiki is the main source of documentation for designers, engineers, and developers working with (or contributing to) the Wikihouse Wren building language. If this is your first time hearing about Wikihouse, we recommend starting with the  [Wikihouse website](http://wikihouse.cc/)
 
+
 | About Wren  | Project & Community  | Design Guide  |  Technical Documentation |
 |---|:---:|:---:|:---|
 |   |   |   |   |
 |   |   |   |   |
-| Introducing Wikihouse Wren - why we created it and how it works  | About the open-source project, our community and how to contribute  | Contribute to the ongoing development of Wren  | Detailed technical documentation on Wren and its sub-components |
+|Introducing Wikihouse Wren - why we created it and how it works |About the open-source project, our community and how to contribute |Contribute to the ongoing development of Wren |Detailed technical documentation on Wren and its sub-components |
