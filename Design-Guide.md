@@ -22,3 +22,9 @@ Begin by deciding on the form of your structure. This form can vary over the len
 Box frames are repeated every 1.2m by default.
 
 This leaves a clear opening size of 1050mm for windows and doors along the side walls, roof and floor. Within these rules, openings can be positioned more or less anywhere in the design. In the end walls, openings can be any size or shape.
+
+## 4. FRAMES
+
+The frame profile has a set ‘depth’. The default frame depth is 250mm, though it can be lower (min 200mm) for smaller structures or higher for larger ones. Download the sketchup model and turn on ‘hidden geometry’ and ‘colour by layer’. You will see that the frame is quite easy to build in sketchup, since it mostly comprises of a repetitive grammar of 300mm long lego-like modules.
+
+As a rule, joints in the frame should be located at least two modules from a corner. Never locate joints in the middle of a span. And remember, no piece can be larger than 1200 x 2400 overall, or it won’t fit on a sheet. To mistake-proof your design, try to orientate your ‘male to female’ joints in such a way that it is impossible to put parts in the wrong way around).
