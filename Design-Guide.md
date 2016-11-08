@@ -28,3 +28,19 @@ This leaves a clear opening size of 1050mm for windows and doors along the side 
 The frame profile has a set ‘depth’. The default frame depth is 250mm, though it can be lower (min 200mm) for smaller structures or higher for larger ones. Download the sketchup model and turn on ‘hidden geometry’ and ‘colour by layer’. You will see that the frame is quite easy to build in sketchup, since it mostly comprises of a repetitive grammar of 300mm long lego-like modules.
 
 As a rule, joints in the frame should be located at least two modules from a corner. Never locate joints in the middle of a span. And remember, no piece can be larger than 1200 x 2400 overall, or it won’t fit on a sheet. To mistake-proof your design, try to orientate your ‘male to female’ joints in such a way that it is impossible to put parts in the wrong way around).
+
+The full box-frames are assembled from four types of part. ‘F’ pieces The frame or ‘F’ pieces are the main face of the box frame, and are named F1, F2, F3 etc. Spacers The long thin pieces. These mallet into the frame. You’ll notice that the slots for the spacers don’t have ‘dog bones’ - instead they crush in to form a tight fit.
+
+Space invaders (so-named by the WikiHouseNZ team because of their shape) are the little spacers that keep the frame in a box shape. These only need to be positioned at occasional intervals. Reinforcers These serve to stiffen the corners, and bridge forces across joints in the spacers. In some cases it will be sufficient to simply add these into the frame, in others it may be necessary to use an adhesive to fix these to the F pieces. This is very much ‘in development’. Always work with an engineer to ascertain this.
+
+Frames are assembled on a flat surface first, then raised. At some point during the process insulation needs to be added to the inside of the box frame. This will change depending on what insulation you use.
+
+## 5. CONNECTORS
+
+Connectors are generic; generally there are only two types. ‘Primary’ connectors slot in during the barn-raising, and are pegged into place. ‘secondary’ connectors just slot into place after the frames have been raised. Generally you only need connectors at the corners, but you will also need to put them in to support floor panels etc.
+
+Sometimes it may be useful to make a special connector, name it with a *, and change the size of the slot-part at the end. That way, no one will ever be to put it into the wrong location (a bit like a key).
+
+## 6. SHEATHING PANELS
+
+The panels are an integral part of the structure, providing rigidity to the frame. They slot onto the ‘grips’ and must be screwed onto the box frames at regular intervals (we suggest every 150mm).
