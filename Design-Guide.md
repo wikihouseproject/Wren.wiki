@@ -99,10 +99,10 @@ The system is designed to be as ‘product agnostic as possible’, allowing you
 
 Particularly important elements include:
 
-Breather membrane
+**Breather membrane**
 The chassis should be wrapped in a breather membrane (such as Tyvek Supro or similar).
 
-Insulation
+**Insulation**
 Solutions include soft-fill insulation (we suggest sheep’s wool or other recycled products, fibreglass insulation is horribly itchy and volunteers will hate it!), expanded polystyrene (must be pre-cut) or blow-in cellulose (a key element of this is the cost of blowing in. Can anyone invent or source a low-cost / hireable blower that will allow self-builders to do this for themselves?).
 
 ## SHARE YOUR DESIGN & DOCUMENTATION
