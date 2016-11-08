@@ -1,9 +1,9 @@
 A brief introduction to the latest WikiHouse structural system, and how to get started using it.
 
-1 SITE & FOOTINGS
-2 FORM
-3 OPENINGS
-4
+-1 SITE & FOOTINGS
+-2 FORM
+-3 OPENINGS
+-4
 
 ## IMPORTANT
 As always – all information is shared under the licences & terms of the WikiHouse constitution . All information is shared ‘as is’, and without any kind of liability or guarantee, and will not be appropriate for all uses & contexts without modification and/or testing. Make sure you consult an engineer and/or other relevant experts, and comply with all local
