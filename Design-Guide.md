@@ -7,3 +7,12 @@ legislation - as you usually would.
 ## 1. SITE & FOOTINGS
 
 The WikiHouse chassis system can be used on more or less any site, including sloping sites, however the site must provide 2 or more ‘rails’ (usually timber joists) which are parallel and level. These ‘rails’ can be supported by almost any kind of foundation type (eg screw piles, concrete trench foundations, adjustable pads etc.) They can also ‘step’ down a hill if required. The chassis can then be assembled onto those rails, and bolted to them using steel brackets.
+
+## 2. FORM
+
+Begin by deciding on the form of your structure. This form can vary over the length of the house, providing all the connection points line-up. The rules are:
+
+- Max room span (generally max 3.6m for a single storey stucture is a good rule of thumb, however this will vary with loads (eg wind, snow etc), size, beam depth, materials and for two-storey designs. Engineers may be able to work out solutions for a range of possible spans and heights, including up to 4.8m, but this is not yet fully codified into general rules.
+- Overall width (how many spans) is theoretically unlimited (within reason)
+- Overall height Maximum number of storeys so far is 2. Ultimately the target is 3 storeys, but more development work is needed to achieve this.
+- Roof Profile Can be more or less any shape in section, but cannot include curves (currently) and cannot slope along the length of the house, only the width. Where very unusual shapes of roof are used, you may need to introduce an extra supporting wall or horizontal section as a tie (consult an engineer).
