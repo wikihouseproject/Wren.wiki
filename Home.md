@@ -13,4 +13,4 @@ This wiki is the main source of documentation for designers, engineers, and deve
 |---|:---:|:---:|---:|
 |   |   |   |   |
 |   |   |   |   |
-| Introducing Wikihouse Wren - why we created it and how it works  | About the open-source project, our community and how to contribute  |   |   |
+| Introducing Wikihouse Wren - why we created it and how it works  | About the open-source project, our community and how to contribute  | Contribute to the ongoing development of Wren  | Detailed technical documentation on Wren and its sub-components |
