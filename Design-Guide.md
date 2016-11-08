@@ -56,3 +56,62 @@ Once you have a complete assembled chassis, internal and end walls are separate 
 ## 8. NAMING YOUR PARTS
 
 In the sketchup model, open ‘Entity Info’ and click into individual parts to find their names. There is a whole naming system to adopt, based on which type of part it is. Frame (F), Spacer (S), Connector (C),External panels (EX), Internal panels (IN) and lateral walls (L). This helps understanding and using the parts on site. Without their names cut into them, the parts are essentially useless.
+
+Each complete box frame has a letter, eg a house might have several type ‘A’ frames, a few type ‘B’ frames etc. The order of these can be understood like a DNA chain along the house. eg. A, A, B, B, A. So the first F piece in frame type A would be called ‘ A/F1’ for example.
+
+## 9. CREATING YOUR CUTTING FILES
+
+Parts can be laid out onto cutting files manually in sketchup (you will need sketchup pro to export a dxf file) or use CNC software such as V carve. Free tools to make this process easier are currently in development.
+
+Parts need to be ‘offset’, to give the structure some tolerance. Without these tolerances, the frame will be almost impossible to assemble. As a general rule, outer edges of parts should be offset inwards by 0.25mm (to make the parts smaller). Slots in parts should be offset outwards by 0.5mm (to make the slots larger). However, this does not apply to the ‘crush’ holes for spacers, which need to be tight.
+
+Check the guide cutting file (.dxf) in one of the project repositories (ie. Microhouse), to view the layer names etc. In fact you might want to use it as a template.
+
+Always cut a test piece first with the material and the machine you are going to use, and adjust the tolerances accordingly. It should be reasonably easy to assemble, but tight when assembled.
+
+## 10. MATERIALS
+
+The WikiHouse chassis system is designed to use any structural panel material (usually structural plywood), of size 1220mm x 2440mm x 18mm (or 1200mm x 2400 x 18mm in Europe). However there are some other factors to consider:
+
+Tolerance Even though the stated thickness may be 18mm, within the pallet thicknesses can vary. Parts need to fall within +/- 0.5mm - in other words, 17.5mm-18.5mm . Any sheet outside this range should only be used for external panels.
+
+Keep dry! Do not let the parts be exposed to prolonged moisture, humidity or hot direct sunlight. This causes them to expand or shrink and can make them unusable.
+
+Structural performance There are various existing standards for panel products, but they may be tested to varying degrees. If in doubt, consult an engineer. We have found that WISA structural spruce plywood is a good bet.
+
+Sustainably-sourced Always use FSC (or equivalent) certified timber. Obviously.
+
+Off-gassing Adhesives used in wood products can off-gas chemicals, which don’t make for healthy environments. While the industry is improving on this, always look for plywood or OSB which is formaldehyde-free.
+
+## 11. CNC MANUFACTURING
+
+WikiHouse parts can be cut on any 3-axis (or more) 4x8’ CNC machine, which range in price from a Blackfoot , a Marchant Dice , a ShopBot through to more expensive industrial-grade CNC machines which in some cases can even auto-feed. You can also find a local CNC workshop and ask them to quote the cost of cutting it for you.
+
+Different machines will do the job at different speeds, and this matters, because this is the potential bottleneck. Assume you’ll need 5-6 sheets per m2 of floor area and approx 30 mins per sheet). We strongly recommend you use a CNC with a vacuum-bed and a highly effective dust extract to keep the pace up. Always wear ear protection, goggles and dust masks.
+
+## 12. TOOLS
+
+Include several Wiki-mallets (‘persuaders’) and ‘Stepups’ in your cutting files. They’re very, very useful for all kinds of things, from making a level surface, to safe working above your head, to getting in and out of the house during the construction process, or simply for sitting on when you have a tea break!
+
+## 13. OTHER BUILDING ELEMENTS
+
+The system is designed to be as ‘product agnostic as possible’, allowing you to use almost any kind of cladding, internal lining, services, insulation, footings, doors, windows etc as possible. However, some solutions work better than others. It’s worth investigating other projects as they emerge to learn lessons.
+
+Particularly important elements include:
+
+Breather membrane
+The chassis should be wrapped in a breather membrane (such as Tyvek Supro or similar).
+
+Insulation
+Solutions include soft-fill insulation (we suggest sheep’s wool or other recycled products, fibreglass insulation is horribly itchy and volunteers will hate it!), expanded polystyrene (must be pre-cut) or blow-in cellulose (a key element of this is the cost of blowing in. Can anyone invent or source a low-cost / hireable blower that will allow self-builders to do this for themselves?).
+
+## SHARE YOUR DESIGN & DOCUMENTATION
+
+Please do share lessons, design files, photos, and costings from your project. There are number of
+ways you can share them.
+
+Slack
+The WikiHouse Developer Community Slack channel. Request an invitation here
+
+Twitter
+Tweet to @WikiHouse .
