@@ -16,3 +16,9 @@ Begin by deciding on the form of your structure. This form can vary over the len
 - Overall width (how many spans) is theoretically unlimited (within reason)
 - Overall height Maximum number of storeys so far is 2. Ultimately the target is 3 storeys, but more development work is needed to achieve this.
 - Roof Profile Can be more or less any shape in section, but cannot include curves (currently) and cannot slope along the length of the house, only the width. Where very unusual shapes of roof are used, you may need to introduce an extra supporting wall or horizontal section as a tie (consult an engineer).
+
+## 3. OPENINGS
+
+Box frames are repeated every 1.2m by default.
+
+This leaves a clear opening size of 1050mm for windows and doors along the side walls, roof and floor. Within these rules, openings can be positioned more or less anywhere in the design. In the end walls, openings can be any size or shape.
