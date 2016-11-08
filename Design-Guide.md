@@ -44,3 +44,15 @@ Sometimes it may be useful to make a special connector, name it with a *, and ch
 ## 6. SHEATHING PANELS
 
 The panels are an integral part of the structure, providing rigidity to the frame. They slot onto the ‘grips’ and must be screwed onto the box frames at regular intervals (we suggest every 150mm).
+
+Note the ‘zip’ seams where two panels meet, transferring forces along the skin of the structure. 
+
+During assembly, fit the external panels first and add the panels as you go, forcing the frame gradually into precise alignment (usually some encouragement with a screwdriver or by ‘donkey kicking’ the frame is needed)
+
+## 7. LATERAL WALLS
+
+Once you have a complete assembled chassis, internal and end walls are separate ‘stud’ wall kits which are simply screwed into the frame at the appropriate location. This also means they can be positioned anywhere, and changed during the life of the building.
+
+## 8. NAMING YOUR PARTS
+
+In the sketchup model, open ‘Entity Info’ and click into individual parts to find their names. There is a whole naming system to adopt, based on which type of part it is. Frame (F), Spacer (S), Connector (C),External panels (EX), Internal panels (IN) and lateral walls (L). This helps understanding and using the parts on site. Without their names cut into them, the parts are essentially useless.
