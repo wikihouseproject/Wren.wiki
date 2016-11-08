@@ -1,0 +1,1 @@
+About the open-source project, our community and how to contribute
