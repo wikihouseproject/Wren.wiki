@@ -1,6 +1,6 @@
 # WikiHouse CNC Manufacturing Guide
 
-Generally the manufacture of the Wikihouse chassis components follows common CNC procedures. Whilst we have been involved in the manufacture of a number of projects and honed our approach, there is still differing strategies, and tied into router speed, number of passes needed, all trying to find the balance between running too slow which will burn out cutters, and too fast which may leave rougher edge and risk breaking router bits.
+Generally the manufacture of the Wikihouse chassis components follows common CNC procedures. Whilst we have been involved in the manufacture of a number of projects, there is still many strategies and approaches depending on the CNC machine, router cutting bit, and speed of passes. The key is finding the right balance between running the CNC too slow, which will burn out cutters, or too fast which may leave splintered edge and risk breaking router bits.
 
 Wikihouse parts are transformed into 2D profiles and nested onto 2440mm x 1220mm sheets in CAD. Cutting files are supplied in .DXF or .DWG format, which can be converted by most CAM (Computer Aided Manufacturing) software to g-code for CNC production by the manufacturer. 
 
