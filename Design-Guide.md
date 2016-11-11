@@ -85,9 +85,8 @@ The WikiHouse chassis system is designed to use any structural panel material (u
 
 ## 11. CNC MANUFACTURING
 
-WikiHouse parts can be cut on any 3-axis (or more) 4x8’ CNC machine, which range in price from a Blackfoot , a Marchant Dice , a ShopBot through to more expensive industrial-grade CNC machines which in some cases can even auto-feed. You can also find a local CNC workshop and ask them to quote the cost of cutting it for you.
+See the [CNC Manufacturing Guide here](https://github.com/wikihouseproject/Wren/wiki/CNC-Manufacturing-Guide)
 
-Different machines will do the job at different speeds, and this matters, because this is the potential bottleneck. Assume you’ll need 5-6 sheets per m2 of floor area and approx 30 mins per sheet). We strongly recommend you use a CNC with a vacuum-bed and a highly effective dust extract to keep the pace up. Always wear ear protection, goggles and dust masks.
 
 ## 12. TOOLS
 
