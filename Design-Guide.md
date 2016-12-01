@@ -33,7 +33,7 @@ The default frame box depth is 250mm and width is 150mm, though it can be lower 
 
 The full Superbox Frames are assembled from the following components:
 
-#3.1 Fins (F)
+###3.1 Fins (F)
 
 Grips are 18mm high stubs that connect the assembled frames to the sheathing panels. By default these are 180mm long, and arrayed around the whole fin on a repetitive grammar of 300mm modules. A slot is included at each grip location where the spacers will fit into.
 
@@ -44,13 +44,13 @@ Be mindful to keep slots and holes in the fins to a minimum size (we suggest sma
 
 Notches into the depth of the Fins should be avoided, particularly at the corners, as this will reduce its structural effectiveness. 
 
-#3.2 Reinforcers (R)
+###3.2 Reinforcers (R)
 Reinforcers are normally required around corners, where the Spacers are discontinuous.
 The Reinforcers can be screwed (in a repeating grid pattern) or glue-bonded to the inside of the corner fins. This doubles the material thickness around the corners where the spacers are discontinuous and don’t carry any load. 
 As a general rule the reinforcers should cover a minimum of two grips out from the corner junctions.
 
 
-#3.3 Spacers (S)
+###3.3 Spacers (S)
 These form the top and bottom flanges of the Superbox, so there is internal row (IN) and an external row (EX) all around the Frame.
 They mallet into slots in the Fins, located at every grip point. You’ll notice that these slots don’t have ‘dog bones’ - instead they crush in to form a tight fit.
 If a span exceeds 2.4m (sheet length) you’ll need to join two or more lengths of Spacers together using a dovetail joint. These joints should be located away from D-joints in the Fins to keep structural continuity in the Frame.
