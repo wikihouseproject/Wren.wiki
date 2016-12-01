@@ -60,29 +60,46 @@ Frames are assembled on a flat surface first, then raised. At some point during 
 
 ## 5. CONNECTORS
 
-Connectors are generic; generally there are only two types. ‘Primary’ connectors slot in during the barn-raising, and are pegged into place. ‘secondary’ connectors just slot into place after the frames have been raised. Generally you only need connectors at the corners, but you will also need to put them in to support floor panels etc.
+Connectors are generic, and relative to the depth of the Frame, by default 250mm. Generally there are only two types:
 
-Sometimes it may be useful to make a special connector, name it with a *, and change the size of the slot-part at the end. That way, no one will ever be to put it into the wrong location (a bit like a key).
+-‘Primary’ connectors (C1) slot in between frames during the barn-raising. In the floor these act as joists to support floor panels etc. at the corner points are pegged into place.
+
+-‘Secondary’ connectors (C2) just slot into place in the roof after the frames have been raised. 
+
 
 ## 6. SHEATHING PANELS
 
-The panels are an integral part of the structure, providing rigidity to the frame. They slot onto the ‘grips’ and must be screwed onto the box frames at regular intervals (we suggest every 150mm).
+The sheathing panels are an integral part of the structure, providing rigidity to the frame. They slot onto the ‘grips’ around the frame and line the bays between frames, both internally and externally.
 
-Note the ‘zip’ seams where two panels meet, transferring forces along the skin of the structure. 
+As rule, try and keep these panels as large ( near 1200 x 2400mm) as possible. If a wall, floor or roof span exceeds 2.4m then a dovetail ‘zip’ provides the connection and continuity between two panels, transferring forces along the skin of the structure. In the floor it’s best to locate this zip joint on a floor connector to prevent sagging over time.
 
-During assembly, fit the external panels first and add the panels as you go, forcing the frame gradually into precise alignment (usually some encouragement with a screwdriver or by ‘donkey kicking’ the frame is needed)
+The panels must be screwed directly onto the Spacers in the superbox frames at regular intervals (we suggest every 150mm). This prevents the panels being pulled off the frames by wind suction, and stabilises the frames by providing racking resistance.
 
-## 7. LATERAL WALLS
 
-Once you have a complete assembled chassis, internal and end walls are separate ‘stud’ wall kits which are simply screwed into the frame at the appropriate location. This also means they can be positioned anywhere, and changed during the life of the building.
+## 7. OPENINGS FOR WINDOWS / DOORS
 
-## 8. NAMING YOUR PARTS
+Openings for windows and doors can be made in any bays in the side walls and roof. Any side wall openings can be as wide as the gap between two frames (nominally 1050mm) and as long as the wall or roof span.
 
-In the sketchup model, open ‘Entity Info’ and click into individual parts to find their names. There is a whole naming system to adopt, based on which type of part it is. Frame (F), Spacer (S), Connector (C),External panels (EX), Internal panels (IN) and lateral walls (L). This helps understanding and using the parts on site. Without their names cut into them, the parts are essentially useless.
+The openings are ‘boxed out’ with plywood trimmers, which form the sill, lintel and jambs so windows and doors can be easily installed.
 
-Each complete box frame has a letter, eg a house might have several type ‘A’ frames, a few type ‘B’ frames etc. The order of these can be understood like a DNA chain along the house. eg. A, A, B, B, A. So the first F piece in frame type A would be called ‘ A/F1’ for example.
+Be sure to keep enough bays ‘solid’ without openings along the length of the structure for bracing. 
 
-## 9. CREATING YOUR CUTTING FILES
+
+## 8. GABLE END WALLS
+
+While the moment-resisting Frames do most of the work, the End Walls need to be self-supporting and not blow out under excessive loads. Earlier versions of Wren proposed a plywood stud wall system, but this relied on screwing panels into the end-grain of the plywood. The structural strength of this cannot be currently verified as there isn’t any available data on the resistance/pull-out loads of a screw into the end-grain. 
+
+The current system employs a series of structural boxes (or cassettes), with an internal framing which creates a fixing face around the edges of each box for screwing the facing panels to.
+
+There is a possibility for the End Wall boxes to act a shear walls in the future, and therefore reduce the lateral loading the frames and sheathing. More development and analysis is still needed to verify this.
+
+
+## 9. INTERNAL WALLS
+
+Once you have a complete assembled chassis, internal walls are separate ‘stud’ wall box kits which are simply screwed into the frame at the appropriate location. Generally these are not load-bearing so they can be positioned anywhere, and changed during the life of the building.
+
+
+## 10. CREATING YOUR CUTTING FILES
 
 Parts can be laid out onto cutting files manually in sketchup (you will need sketchup pro to export a dxf file) or use CNC software such as V carve. Free tools to make this process easier are currently in development.
 
@@ -91,6 +108,7 @@ Parts need to be ‘offset’, to give the structure some tolerance. Without the
 Check the guide cutting file (.dxf) in one of the project repositories (ie. Microhouse), to view the layer names etc. In fact you might want to use it as a template.
 
 Always cut a test piece first with the material and the machine you are going to use, and adjust the tolerances accordingly. It should be reasonably easy to assemble, but tight when assembled.
+
 
 ## 10. MATERIALS
 
