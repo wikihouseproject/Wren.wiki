@@ -25,21 +25,36 @@ Overall height - Maximum number of storeys in completed projects so far is 2. Ul
 Roof Profile can be more or less any shape in section, but cannot include curves (currently) and cannot slope along the length of the house, only the width. Where very unusual shapes of roof are used, you may need to introduce an extra supporting wall or horizontal section as a tie (consult an engineer).
 
 
-## 3. OPENINGS
+## 3. FRAMES
 
-Box frames are repeated every 1.2m by default.
+Also called a Superbox, this a moment-resisting portal frame, repeated along the length (y-axis) of the structure. It is made up from two primary elements: Fins and Spacers, with joints staggered to ensure structural continuity.
 
-This leaves a clear opening size of 1050mm for windows and doors along the side walls, roof and floor. Within these rules, openings can be positioned more or less anywhere in the design. In the end walls, openings can be any size or shape.
+The default frame box depth is 250mm and width is 150mm, though it can be lower for smaller structures or higher for larger ones.
 
-## 4. FRAMES
+The full Superbox Frames are assembled from the following components:
 
-The frame profile has a set ‘depth’. The default frame depth is 250mm, though it can be lower (min 200mm) for smaller structures or higher for larger ones. Download the sketchup model and turn on ‘hidden geometry’ and ‘colour by layer’. You will see that the frame is quite easy to build in sketchup, since it mostly comprises of a repetitive grammar of 300mm long lego-like modules.
+#3.1 Fins (F)
 
-As a rule, joints in the frame should be located at least two modules from a corner. Never locate joints in the middle of a span. And remember, no piece can be larger than 1200 x 2400 overall, or it won’t fit on a sheet. To mistake-proof your design, try to orientate your ‘male to female’ joints in such a way that it is impossible to put parts in the wrong way around).
+Grips are 18mm high stubs that connect the assembled frames to the sheathing panels. By default these are 180mm long, and arrayed around the whole fin on a repetitive grammar of 300mm modules. A slot is included at each grip location where the spacers will fit into.
 
-The full box-frames are assembled from four types of part. ‘F’ pieces The frame or ‘F’ pieces are the main face of the box frame, and are named F1, F2, F3 etc. Spacers The long thin pieces. These mallet into the frame. You’ll notice that the slots for the spacers don’t have ‘dog bones’ - instead they crush in to form a tight fit.
+Dovetail (D) joints split fins into parts so no piece is larger than 1200 x 2400 overall, otherwise it won’t fit on a sheet. Where these D-joints are located needs specific engineering consideration, and should always be a minimum of 2 grips away from any corner or junction. To mistake-proof your design, try to orientate your ‘male to female’ joints in such a way that it is impossible to put parts in the wrong way
 
-Space invaders (so-named by the WikiHouseNZ team because of their shape) are the little spacers that keep the frame in a box shape. These only need to be positioned at occasional intervals. Reinforcers These serve to stiffen the corners, and bridge forces across joints in the spacers. In some cases it will be sufficient to simply add these into the frame, in others it may be necessary to use an adhesive to fix these to the F pieces. This is very much ‘in development’. Always work with an engineer to ascertain this.
+Fins are duplicated and spaced apart to form the sides of the Superbox Frame.
+Be mindful to keep slots and holes in the fins to a minimum size (we suggest smaller than 18 x 50mm) so as not to compromise the structural integrity of the frames.
+
+Notches into the depth of the Fins should be avoided, particularly at the corners, as this will reduce its structural effectiveness. 
+
+#3.2 Reinforcers (R)
+Reinforcers are normally required around corners, where the Spacers are discontinuous.
+The Reinforcers can be screwed (in a repeating grid pattern) or glue-bonded to the inside of the corner fins. This doubles the material thickness around the corners where the spacers are discontinuous and don’t carry any load. 
+As a general rule the reinforcers should cover a minimum of two grips out from the corner junctions.
+
+
+#3.3 Spacers (S)
+These form the top and bottom flanges of the Superbox, so there is internal row (IN) and an external row (EX) all around the Frame.
+They mallet into slots in the Fins, located at every grip point. You’ll notice that these slots don’t have ‘dog bones’ - instead they crush in to form a tight fit.
+If a span exceeds 2.4m (sheet length) you’ll need to join two or more lengths of Spacers together using a dovetail joint. These joints should be located away from D-joints in the Fins to keep structural continuity in the Frame.
+At occasional intervals in-between the two rows of Spacers sit the Space-Invaders (so-named by the WikiHouseNZ team because of their shape), which keep the Frame in a box shape during assembly.
 
 Frames are assembled on a flat surface first, then raised. At some point during the process insulation needs to be added to the inside of the box frame. This will change depending on what insulation you use.
 
