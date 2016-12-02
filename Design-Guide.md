@@ -7,17 +7,30 @@ legislation - as you usually would.
 
 ## 1. MATERIALS
 
+![Materials](https://github.com/wikihouseproject/Wren/blob/master/Images/Materials-01.png)
+
 The WikiHouse chassis system is designed to use any structural panel material (usually structural plywood), of size 1220mm x 2440mm x 18mm (or 1200mm x 2400 x 18mm in Europe). However there are some other factors to consider:
 
-**Tolerance** Even though the stated thickness may be 18mm, within the pallet thicknesses can vary. Parts need to fall within +/- 0.5mm - in other words, 17.5mm-18.5mm . Any sheet outside this range should only be used for external panels.
+**Tolerance** 
+Even though the stated thickness may be 18mm, within the pallet thicknesses can vary. Parts need to fall within +/- 0.5mm - in other words, 17.5mm-18.5mm . Any sheet outside this range should only be used for external panels.
 
-**Keep dry!** Do not let the parts be exposed to prolonged moisture, humidity or hot direct sunlight. This causes them to expand or shrink and can make them unusable.
+**Keep dry!** 
+Do not let the parts be exposed to prolonged moisture, humidity or hot direct sunlight. This causes them to expand or shrink and can make them unusable.
 
-**Structural performance** There are various existing standards for panel products, but they may be tested to varying degrees. If in doubt, consult an engineer. We have found that WISA structural spruce plywood is a good bet.
+**Structural performance** 
+There are various existing standards for panel products, but they may be tested to varying degrees. Your sheet material should meet the following technical criteria (if in doubt, consult an engineer):
 
-**Sustainably-sourced** Always use FSC (or equivalent) certified timber. Obviously.
++Compliant with BS EN 13986, suitable for use as structural floor decking on joists
++Compliant with BS EN 12871
++Preservative treatment as Wood Protection Association Commodity Specification C11.
++To be sourced from Europe or America, no Far Eastern wood-based panels to be used.
 
-**Off-gassing** Adhesives used in wood products can off-gas chemicals, which don’t make for healthy environments. While the industry is improving on this, always look for plywood or OSB which is formaldehyde-free.
+
+**Sustainably-sourced** 
+Always use FSC (or equivalent) certified timber. Obviously.
+
+**Off-gassing** 
+Adhesives used in wood products can off-gas chemicals, which don’t make for healthy environments. While the industry is improving on this, always look for plywood or OSB which is formaldehyde-free.
 
 
 ## 2. FORM
