@@ -35,6 +35,8 @@ Adhesives used in wood products can off-gas chemicals, which don’t make for he
 
 ## 2. FORM
 
+![Form](https://github.com/wikihouseproject/Wren/blob/master/Images/Form-01.png)
+
 Begin by deciding on the form of your structure. This form can vary over the length of the house, providing all the connection points line-up. The rules are:
 
 Max room span - this will vary with load (eg wind, snow etc), size, frame depth, materials. Room spans of up to 4.2m on single storey structures have been previously achieved. Engineers may be able to work out solutions for a range of possible spans and heights.
