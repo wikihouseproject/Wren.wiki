@@ -82,7 +82,9 @@ As a general rule the reinforcers should cover a minimum of two grips out from t
 
 ###3.3 Spacers (S)
 These form the top and bottom flanges of the Superbox, so there is internal row (IN) and an external row (EX) all around the Frame.
+
 They mallet into slots in the Fins, located at every grip point. You’ll notice that these slots don’t have ‘dog bones’ - instead they crush in to form a tight fit.
+
 If a span exceeds 2.4m (sheet length) you’ll need to join two or more lengths of Spacers together using a dovetail joint. These joints should be located away from D-joints in the Fins to keep structural continuity in the Frame.
 At occasional intervals in-between the two rows of Spacers sit the Space-Invaders (so-named by the WikiHouseNZ team because of their shape), which keep the Frame in a box shape during assembly.
 
@@ -109,6 +111,8 @@ The panels must be screwed directly onto the Spacers in the superbox frames at r
 
 
 ## 7. OPENINGS FOR WINDOWS / DOORS
+
+![Openings](https://github.com/wikihouseproject/Wren/blob/master/Images/Openings-01.png)
 
 Openings for windows and doors can be made in any bays in the side walls and roof. Any side wall openings can be as wide as the gap between two frames (nominally 1050mm) and as long as the wall or roof span.
 
