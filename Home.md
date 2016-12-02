@@ -13,5 +13,5 @@ This wiki is the main source of documentation for designers, engineers, and deve
 | About Wren  | Project & Community  | Technical Design Guide  |
 |---|:---|:---|:---|
 |   |   |   |   |
-| [About Wren](https://github.com/wikihouseproject/Wren/wiki/About-Wren) | [Project & Community](https://github.com/wikihouseproject/Wren/wiki/Project-&-Community) | [Design Guide](https://github.com/wikihouseproject/Wren/wiki/Design-Guide)  | 
+| [About Wren](https://github.com/wikihouseproject/Wren/wiki/About-Wren) | [Project & Community](https://github.com/wikihouseproject/Wren/wiki/Project-&-Community) | [Design Guide](https://github.com/wikihouseproject/Wren/wiki/Wren-Technical-Design-Guide)  | 
 |Introducing Wikihouse Wren - why we created it and how it works |About the open-source project, our community and how to contribute |Detailed technical documentation on Wren and its sub-components |
