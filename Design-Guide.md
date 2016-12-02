@@ -41,13 +41,13 @@ Adhesives used in wood products can off-gas chemicals, which don’t make for he
 
 Begin by deciding on the form of your structure. This form can vary over the length of the house, providing all the connection points line-up. The rules are:
 
-Max room span - this will vary with load (eg wind, snow etc), size, frame depth, materials. Room spans of up to 4.2m on single storey structures have been previously achieved. Engineers may be able to work out solutions for a range of possible spans and heights.
+**Max room span** - this will vary with load (eg wind, snow etc), size, frame depth, materials. Room spans of up to 4.2m on single storey structures have been previously achieved. Engineers may be able to work out solutions for a range of possible spans and heights.
 
-Overall width - Theoretically you can have an unlimited number of spans (within reason), provided you have a practical method for raising the completed frames upright.
+**Overall width** - Theoretically you can have an unlimited number of spans (within reason), provided you have a practical method for raising the completed frames upright.
 
-Overall height - Maximum number of storeys in completed projects so far is 2. Ultimately the target is 3 storeys, but more development work is needed to achieve this. Depending on your site conditions, you may need to be mindful of the implications of tall, steep designs increasing wind loads on the structure. 
+**Overall height** - Maximum number of storeys in completed projects so far is 2. Ultimately the target is 3 storeys, but more development work is needed to achieve this. Depending on your site conditions, you may need to be mindful of the implications of tall, steep designs increasing wind loads on the structure. 
 
-Roof Profile can be more or less any shape in section, but cannot include curves (currently) and cannot slope along the length of the house, only the width. Where very unusual shapes of roof are used, you may need to introduce an extra supporting wall or horizontal section as a tie (consult an engineer).
+**Roof Profile** can be more or less any shape in section, but cannot include curves (currently) and cannot slope along the length of the house, only the width. Where very unusual shapes of roof are used, you may need to introduce an extra supporting wall or horizontal section as a tie (consult an engineer).
 
 
 ## 3. FRAMES
