@@ -20,10 +20,10 @@ Do not let the parts be exposed to prolonged moisture, humidity or hot direct su
 **Structural performance** 
 There are various existing standards for panel products, but they may be tested to varying degrees. Your sheet material should meet the following technical criteria (if in doubt, consult an engineer):
 
-+Compliant with BS EN 13986, suitable for use as structural floor decking on joists
-+Compliant with BS EN 12871
-+Preservative treatment as Wood Protection Association Commodity Specification C11.
-+To be sourced from Europe or America, no Far Eastern wood-based panels to be used.
++ Compliant with BS EN 13986, suitable for use as structural floor decking on joists
++ Compliant with BS EN 12871
++ Preservative treatment as Wood Protection Association Commodity Specification C11.
++ To be sourced from Europe or America, no Far Eastern wood-based panels to be used.
 
 
 **Sustainably-sourced** 
