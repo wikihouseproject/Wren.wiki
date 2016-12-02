@@ -73,7 +73,10 @@ Notches into the depth of the Fins should be avoided, particularly at the corner
 
 ###3.2 Reinforcers (R)
 Reinforcers are normally required around corners, where the Spacers are discontinuous.
-The Reinforcers can be screwed (in a repeating grid pattern) or glue-bonded to the inside of the corner fins. This doubles the material thickness around the corners where the spacers are discontinuous and don’t carry any load. 
+
+The Reinforcers can be screwed (in a repeating grid pattern) or glue-bonded to the inside of the corner fins. 
+
+This doubles the material thickness around the corners where the spacers are discontinuous and don’t carry any load. 
 As a general rule the reinforcers should cover a minimum of two grips out from the corner junctions.
 
 
