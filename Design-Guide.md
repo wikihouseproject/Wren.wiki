@@ -4,13 +4,21 @@ A brief introduction to the latest WikiHouse structural system, and how to get s
 As always – all information is shared under the licences & terms of the WikiHouse constitution . All information is shared ‘as is’, and without any kind of liability or guarantee, and will not be appropriate for all uses & contexts without modification and/or testing. Make sure you consult an engineer and/or other relevant experts, and comply with all local
 legislation - as you usually would.
 
-## 1. SITE & FOOTINGS
 
-The Wren chassis system can be used on more or less any site, including sloping sites, however the site must provide 2 or more ‘rails’ (usually timber joists) which are parallel and level. 
+## 1. MATERIALS
 
-These ‘rails’ can be supported by almost any kind of foundation type (eg screw piles, concrete trench foundations, adjustable pads etc.) They can also ‘step’ down a hill if required. The chassis can then be assembled onto those rails, and bolted to them using steel brackets.
+The WikiHouse chassis system is designed to use any structural panel material (usually structural plywood), of size 1220mm x 2440mm x 18mm (or 1200mm x 2400 x 18mm in Europe). However there are some other factors to consider:
 
-Your foundation design should be always be checked and approved by a certified structural engineer.
+**Tolerance** Even though the stated thickness may be 18mm, within the pallet thicknesses can vary. Parts need to fall within +/- 0.5mm - in other words, 17.5mm-18.5mm . Any sheet outside this range should only be used for external panels.
+
+**Keep dry!** Do not let the parts be exposed to prolonged moisture, humidity or hot direct sunlight. This causes them to expand or shrink and can make them unusable.
+
+**Structural performance** There are various existing standards for panel products, but they may be tested to varying degrees. If in doubt, consult an engineer. We have found that WISA structural spruce plywood is a good bet.
+
+**Sustainably-sourced** Always use FSC (or equivalent) certified timber. Obviously.
+
+**Off-gassing** Adhesives used in wood products can off-gas chemicals, which don’t make for healthy environments. While the industry is improving on this, always look for plywood or OSB which is formaldehyde-free.
+
 
 ## 2. FORM
 
@@ -103,7 +111,16 @@ There is a possibility for the End Wall boxes to act a shear walls in the future
 Once you have a complete assembled chassis, internal walls are separate ‘stud’ wall box kits which are simply screwed into the frame at the appropriate location. Generally these are not load-bearing so they can be positioned anywhere, and changed during the life of the building.
 
 
-## 10. CREATING YOUR CUTTING FILES
+## 10. SITE & FOOTINGS
+
+The Wren chassis system can be used on more or less any site, including sloping sites, however the site must provide 2 or more ‘rails’ (usually timber joists) which are parallel and level. 
+
+These ‘rails’ can be supported by almost any kind of foundation type (eg screw piles, concrete trench foundations, adjustable pads etc.) They can also ‘step’ down a hill if required. The chassis can then be assembled onto those rails, and bolted to them using steel brackets.
+
+Your foundation design should be always be checked and approved by a certified structural engineer.
+
+
+## 11. CREATING YOUR CUTTING FILES
 
 Parts can be laid out onto cutting files manually in sketchup (you will need sketchup pro to export a dxf file) or use CNC software such as V carve. Free tools to make this process easier are currently in development.
 
@@ -113,31 +130,16 @@ Check the guide cutting file (.dxf) in one of the project repositories (ie. Micr
 
 Always cut a test piece first with the material and the machine you are going to use, and adjust the tolerances accordingly. It should be reasonably easy to assemble, but tight when assembled.
 
-
-## 10. MATERIALS
-
-The WikiHouse chassis system is designed to use any structural panel material (usually structural plywood), of size 1220mm x 2440mm x 18mm (or 1200mm x 2400 x 18mm in Europe). However there are some other factors to consider:
-
-**Tolerance** Even though the stated thickness may be 18mm, within the pallet thicknesses can vary. Parts need to fall within +/- 0.5mm - in other words, 17.5mm-18.5mm . Any sheet outside this range should only be used for external panels.
-
-**Keep dry!** Do not let the parts be exposed to prolonged moisture, humidity or hot direct sunlight. This causes them to expand or shrink and can make them unusable.
-
-**Structural performance** There are various existing standards for panel products, but they may be tested to varying degrees. If in doubt, consult an engineer. We have found that WISA structural spruce plywood is a good bet.
-
-**Sustainably-sourced** Always use FSC (or equivalent) certified timber. Obviously.
-
-**Off-gassing** Adhesives used in wood products can off-gas chemicals, which don’t make for healthy environments. While the industry is improving on this, always look for plywood or OSB which is formaldehyde-free.
-
-## 11. CNC MANUFACTURING
+## 12. CNC MANUFACTURING
 
 See the [CNC Manufacturing Guide here](https://github.com/wikihouseproject/Wren/wiki/CNC-Manufacturing-Guide)
 
 
-## 12. TOOLS
+## 13. TOOLS
 
 Include several Wiki-mallets (‘persuaders’) and ‘Stepups’ in your cutting files. They’re very, very useful for all kinds of things, from making a level surface, to safe working above your head, to getting in and out of the house during the construction process, or simply for sitting on when you have a tea break!
 
-## 13. OTHER BUILDING ELEMENTS
+## 14. OTHER BUILDING ELEMENTS
 
 The system is designed to be as ‘product agnostic as possible’, allowing you to use almost any kind of cladding, internal lining, services, insulation, footings, doors, windows etc as possible. However, some solutions work better than others. It’s worth investigating other projects as they emerge to learn lessons.
 
