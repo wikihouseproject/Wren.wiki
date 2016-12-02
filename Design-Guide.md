@@ -27,6 +27,8 @@ Roof Profile can be more or less any shape in section, but cannot include curves
 
 ## 3. FRAMES
 
+![Frames](https://github.com/wikihouseproject/Wren/blob/master/Images/Frame-01.png)
+
 Also called a Superbox, this a moment-resisting portal frame, repeated along the length (y-axis) of the structure. It is made up from two primary elements: Fins and Spacers, with joints staggered to ensure structural continuity.
 
 The default frame box depth is 250mm and width is 150mm, though it can be lower for smaller structures or higher for larger ones.
