@@ -27,11 +27,11 @@ Roof Profile can be more or less any shape in section, but cannot include curves
 
 ## 3. FRAMES
 
-![Frames](https://github.com/wikihouseproject/Wren/blob/master/Images/Frame-01.png)
-
 Also called a Superbox, this a moment-resisting portal frame, repeated along the length (y-axis) of the structure. It is made up from two primary elements: Fins and Spacers, with joints staggered to ensure structural continuity.
 
 The default frame box depth is 250mm and width is 150mm, though it can be lower for smaller structures or higher for larger ones.
+
+![Frames](https://github.com/wikihouseproject/Wren/blob/master/Images/Frame-01.png)
 
 The full Superbox Frames are assembled from the following components:
 
@@ -61,6 +61,8 @@ At occasional intervals in-between the two rows of Spacers sit the Space-Invader
 Frames are assembled on a flat surface first, then raised. At some point during the process insulation needs to be added to the inside of the box frame. This will change depending on what insulation you use.
 
 ## 5. CONNECTORS
+
+![Connectors](https://github.com/wikihouseproject/Wren/blob/master/Images/Connectors-01.png)
 
 Connectors are generic, and relative to the depth of the Frame, by default 250mm. Generally there are only two types:
 
