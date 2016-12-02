@@ -1,6 +1,10 @@
-A brief introduction to the latest WikiHouse structural system, and how to get started using it.
+This is a brief introduction to the latest WikiHouse structural system, and how to get started using it. Use this in coordination with the CNC Manufacturing Guide and each project Assembly Guide
+
+The Wren system has been developed by Momentum Engineering & Architecture 00
 
 ## IMPORTANT
+
+![Important](https://github.com/wikihouseproject/Wren/blob/master/Images/Important.png)
 As always – all information is shared under the licences & terms of the WikiHouse constitution . All information is shared ‘as is’, and without any kind of liability or guarantee, and will not be appropriate for all uses & contexts without modification and/or testing. Make sure you consult an engineer and/or other relevant experts, and comply with all local
 legislation - as you usually would.
 
