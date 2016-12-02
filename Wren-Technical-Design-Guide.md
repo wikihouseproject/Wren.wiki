@@ -1,6 +1,5 @@
 This is a brief introduction to the latest WikiHouse structural system, and how to get started using it. Use this in coordination with the CNC Manufacturing Guide and each project Assembly Guide
 
-The Wren system has been developed by Momentum Engineering & Architecture 00
 
 ## IMPORTANT
 
@@ -112,9 +111,7 @@ The panels must be screwed directly onto the Spacers in the superbox frames at r
 
 ## 7. OPENINGS FOR WINDOWS / DOORS
 
-![Openings](https://github.com/wikihouseproject/Wren/blob/master/Images/Openings-01.png)
-
-Openings for windows and doors can be made in any bays in the side walls and roof. Any side wall openings can be as wide as the gap between two frames (nominally 1050mm) and as long as the wall or roof span.
+Openings for windows and doors can be made in any bays in the side walls and roof. Any side wall openings can be as wide as the gap between two frames (nominally 1050mm) and as long as the wall or roof span. ![Openings](https://github.com/wikihouseproject/Wren/blob/master/Images/Openings-01.png)
 
 The openings are ‘boxed out’ with plywood trimmers, which form the sill, lintel and jambs so windows and doors can be easily installed.
 
