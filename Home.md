@@ -1,6 +1,8 @@
 # WREN Github Wiki
 
 
+![Wikihouse principles](https://github.com/wikihouseproject/Wren/blob/master/Images/Principles-01.png)
+
 Wren is first Wikihouse structural technology developed in the UK, initially for European contexts and climate. Its name comes from the small nesting bird (rather than the British architect), and is the first of many open building systems shared and developed on the Wikihouse platform.
 
 
