@@ -61,7 +61,12 @@ The full Superbox Frames are assembled from the following components:
 
 ###3.1 Fins (F)
 
-Grips are 18mm high stubs that connect the assembled frames to the sheathing panels. By default these are 180mm long, and arrayed around the whole fin on a repetitive grammar of 300mm modules. A slot is included at each grip location where the spacers will fit into.
+
+![Frames](https://github.com/wikihouseproject/Wren/blob/master/Images/FIn-01.png)
+
+Fins are made up from a series of repeated Grips, 18mm high stubs that connect the assembled frames to the sheathing panels. By default these are 180mm long, and arrayed around the whole fin on a repetitive grammar of 300mm modules. A slot is included at each grip location where the spacers will fit into.
+
+![Frames](https://github.com/wikihouseproject/Wren/blob/master/Images/Fin-02.png)
 
 Dovetail (D) joints split fins into parts so no piece is larger than 1200 x 2400 overall, otherwise it won’t fit on a sheet. Where these D-joints are located needs specific engineering consideration, and should always be a minimum of 2 grips away from any corner or junction. To mistake-proof your design, try to orientate your ‘male to female’ joints in such a way that it is impossible to put parts in the wrong way
 
@@ -71,6 +76,9 @@ Be mindful to keep slots and holes in the fins to a minimum size (we suggest sma
 Notches into the depth of the Fins should be avoided, particularly at the corners, as this will reduce its structural effectiveness. 
 
 ###3.2 Reinforcers (R)
+
+![Frames](https://github.com/wikihouseproject/Wren/blob/master/Images/Reinforcers-01.png)
+
 Reinforcers are normally required around corners, where the Spacers are discontinuous.
 
 The Reinforcers can be screwed (in a repeating grid pattern) or glue-bonded to the inside of the corner fins. 
