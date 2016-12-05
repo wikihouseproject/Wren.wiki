@@ -77,7 +77,7 @@ Notches into the depth of the Fins should be avoided, particularly at the corner
 
 ###3.2 Reinforcers (R)
 
-![Frames](https://github.com/wikihouseproject/Wren/blob/master/Images/Reinforcers-01.png)
+![Reinforcer](https://github.com/wikihouseproject/Wren/blob/master/Images/Reinforcer-01.png)
 
 Reinforcers are normally required around corners, where the Spacers are discontinuous.
 
@@ -89,6 +89,8 @@ As a general rule the reinforcers should cover a minimum of two grips out from t
 
 ###3.3 Spacers (S)
 These form the top and bottom flanges of the Superbox, so there is internal row (IN) and an external row (EX) all around the Frame.
+
+![Spacers](https://github.com/wikihouseproject/Wren/blob/master/Images/Spacers-01.png)
 
 They mallet into slots in the Fins, located at every grip point. You’ll notice that these slots don’t have ‘dog bones’ - instead they crush in to form a tight fit.
 
