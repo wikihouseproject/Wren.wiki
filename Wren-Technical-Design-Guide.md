@@ -132,12 +132,16 @@ Be sure to keep enough bays ‘solid’ without openings along the length of the
 
 ## 8. GABLE END WALLS
 
+![End-wall](https://github.com/wikihouseproject/Wren/blob/master/Images/End-wall-02.png)
+
+
 While the moment-resisting Frames do most of the work, the End Walls need to be self-supporting and not blow out under excessive loads. Earlier versions of Wren proposed a plywood stud wall system, but this relied on screwing panels into the end-grain of the plywood. The structural strength of this cannot be currently verified as there isn’t any available data on the resistance/pull-out loads of a screw into the end-grain. 
 
 The current system employs a series of structural boxes (or cassettes), with an internal framing which creates a fixing face around the edges of each box for screwing the facing panels to.
 
 There is a possibility for the End Wall boxes to act a shear walls in the future, and therefore reduce the lateral loading the frames and sheathing. More development and analysis is still needed to verify this.
 
+![End-wall](https://github.com/wikihouseproject/Wren/blob/master/Images/End-wall-01.png)
 
 ## 9. INTERNAL WALLS
 
