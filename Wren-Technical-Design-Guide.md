@@ -146,6 +146,9 @@ Once you have a complete assembled chassis, internal walls are separate ‘stud�
 
 ## 10. SITE & FOOTINGS
 
+![Foundations](https://github.com/wikihouseproject/Wren/blob/master/Images/Foundation-01.png)
+
+
 The Wren chassis system can be used on more or less any site, including sloping sites, however the site must provide 2 or more ‘rails’ (usually timber joists) which are parallel and level. 
 
 These ‘rails’ can be supported by almost any kind of foundation type (eg screw piles, concrete trench foundations, adjustable pads etc.) They can also ‘step’ down a hill if required. The chassis can then be assembled onto those rails, and bolted to them using steel brackets.
