@@ -112,6 +112,8 @@ Connectors are generic, and relative to the depth of the Frame, by default 250mm
 
 ## 6. SHEATHING PANELS
 
+![Panels](https://github.com/wikihouseproject/Wren/blob/master/Images/Sheathing-01.png)
+
 The sheathing panels are an integral part of the structure, providing rigidity to the frame. They slot onto the ‘grips’ around the frame and line the bays between frames, both internally and externally.
 
 As rule, try and keep these panels as large ( near 1200 x 2400mm) as possible. If a wall, floor or roof span exceeds 2.4m then a dovetail ‘zip’ provides the connection and continuity between two panels, transferring forces along the skin of the structure. In the floor it’s best to locate this zip joint on a floor connector to prevent sagging over time.
@@ -121,7 +123,7 @@ The panels must be screwed directly onto the Spacers in the superbox frames at r
 
 ## 7. OPENINGS FOR WINDOWS / DOORS
 
-Openings for windows and doors can be made in any bays in the side walls and roof. Any side wall openings can be as wide as the gap between two frames (nominally 1050mm) and as long as the wall or roof span. ![Openings](https://github.com/wikihouseproject/Wren/blob/master/Images/Openings-01.png)
+Openings for windows and doors can be made in any bays in the side walls and roof. Any side wall openings can be as wide as the gap between two frames (nominally 1050mm) and as long as the wall or roof span. ![Openings](https://github.com/wikihouseproject/Wren/blob/master/Images/Openings-02.png)
 
 The openings are ‘boxed out’ with plywood trimmers, which form the sill, lintel and jambs so windows and doors can be easily installed.
 
