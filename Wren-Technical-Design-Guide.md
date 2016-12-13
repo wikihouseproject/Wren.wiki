@@ -40,7 +40,7 @@ Adhesives used in wood products can off-gas chemicals, which don’t make for he
 
 Begin by deciding on the form of your structure. This form can vary over the length of the house, providing all the connection points line-up. The rules are:
 
-**Max room span** - this will vary with load (eg wind, snow etc), size, frame depth, materials. Room spans of up to 4.2m on single storey structures have been previously achieved. Engineers may be able to work out solutions for a range of possible spans and heights.
+**Max room span** - this will vary with load (eg wind, snow etc), size, frame depth, materials. Room spans limits of up to 3.6m on single storey structures are recommended (although longer spans may be achieved). Be sure to consult a qualified structural engineer to work out solutions for possible spans and heights.
 
 **Overall width** - Theoretically you can have an unlimited number of spans (within reason), provided you have a practical method for raising the completed frames upright.
 
