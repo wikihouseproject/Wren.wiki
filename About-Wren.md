@@ -21,3 +21,10 @@ The Wren construction technology follows the general principles of the WikiHouse
 **Open Source.** System is licensed for open source development, with all documentation shared online.
 
 ## What's next for Wren
+
++ **Pilot Projects**
++ **Accreditation**
++ **Structural Testing**
++ **Grow WikiHouse eco-system**
+
+If you would like to help or contribute to any of these, get touch with us by email: clayton@wikihouse.cc
