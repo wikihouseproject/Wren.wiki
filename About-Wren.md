@@ -1,1 +1,21 @@
-Introducing Wikihouse Wren - why we created it and how it works 
+# Introducing Wikihouse Wren
+
+The first building system designed for open digital manufacturing: a kind of digital ‘Lego’. It can be shared – and written as code. 
+
+It’s the latest development of the original UK-based WikiHouse system, which you may already be familiar with. The new name helps to identify between different structural technologies in the WikiHouse eco-system. 
+
+## Design Objectives
+
+The Wren construction technology follows the general principles of the WikiHouse Constitution. Specifically is developed around these main objectives:
+
+**All sizes fit all.** Develop a flexible system within pre-set rules, which anyone can hack.
+
+**Modular, interoperable & product agnostic.** Eliminate the complexity behind design and construction.
+
+**Grow the citizen house-building sector.** Afford as much power as possible to the end users.
+
+**Replace outdated construction.** Rapid assembly by anyone, eliminating wet trades and heavy machinery through digital manufacturing.
+
+**Open Source.** System is licensed for open source development, with all documentation shared online.
+
+
