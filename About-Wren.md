@@ -1,6 +1,6 @@
 # Introducing Wikihouse Wren
 
-![Wren](https://github.com/wikihouseproject/Wren/blob/master/Images/Process_8.png)
+![Wren](https://github.com/wikihouseproject/Wren/blob/master/Images/Process_8.jpg)
 
 The first building system designed for open digital manufacturing: a kind of digital ‘Lego’. It can be shared – and written as code. 
 
