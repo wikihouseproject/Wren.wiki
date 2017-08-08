@@ -6,7 +6,7 @@ The first building system designed for open digital manufacturing: a kind of dig
 
 It’s the latest development of the original UK-based WikiHouse system, which you may already be familiar with. It's named WREN after the bird, to help to distinguish between different structural technologies emerging in the WikiHouse eco-system. 
 
-Like Darwin's finches, we see different technologies adapting to varying environmental, social and economic contexts around the world, led by local teams who best understand their own needs. WREN is just the first of many. 
+Like Darwin's finches, we see different Wikihouse technologies adapting to varying environmental, social and economic contexts around the world, led by local teams who best understand their own needs. WREN is just the first of many. 
 
 [Detailed guide on the WREN Construction Sequence](https://github.com/wikihouseproject/Wren/blob/master/WikiHouseIntroProcess_v1.0.pdf)
 
