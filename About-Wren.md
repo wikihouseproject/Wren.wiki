@@ -28,3 +28,5 @@ The Wren construction technology follows the general principles of the WikiHouse
 + **Grow WikiHouse eco-system**
 
 If you would like to help or contribute to any of these, get touch with us by email: clayton@wikihouse.cc
+
+![My Unicorn](https://github.com/wikihouseproject/Wren/blob/master/WikiHouseIntroProcess_v1.0.pdf)
