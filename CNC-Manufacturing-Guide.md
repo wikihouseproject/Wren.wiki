@@ -29,7 +29,9 @@ Check the guide cutting file (.dxf) in one of the project repositories (ie. Micr
 
 ### 1.1 Tolerances
 
-Parts need to be ‘offset’, to give the structure some tolerance. Without these tolerances, the frame will be almost impossible to assemble. As a general rule, outer edges of parts should be offset inwards by 0.25mm (to make the parts smaller). Slots in parts should be offset outwards by 0.5mm (to make the slots larger). However, this does not apply to the ‘crush’ holes for spacers, which need to be tight.
+Parts need to be ‘offset’, to give the structure some tolerance. Without these tolerances, the frame will be almost impossible to assemble. While Wren parts are produced for 18.0mm structural plywood, the actual thickness of this material can vary from batch to batch between 17.1mm and 18.1mm, or sometimes more. The best method is to measure your material accurately first with calipers to check the variation in thickness. It's most likely you'll need to apply tolerances (offsets) to the individual parts to ensure the slots and connections are only slightly larger (between 0.25 and 0.5mm) than the material thickness.
+
+If you material measures at 18mm a general rule is that the outer profile edges of parts should be offset inwards by 0.25mm (to make the parts smaller). Slots in parts should be offset outwards by 0.5mm (to make the slots larger). However, this does not apply to the ‘crush’ holes for spacers, which need to be tight. Tolerances can sometimes be adjusted by the CNC manufacturer on their CAM software, or initially by a designer using CAD tools.
 
 Always cut a test piece first with the material and the machine you are going to use, and adjust the tolerances accordingly. It should be reasonably easy to assemble, but tight when assembled. You can download a tolerance test sheet with all major Wren joints at incremental tolerances for you to find the best fit for your material.
 
@@ -47,4 +49,4 @@ Past projects have specified between 3mm and 6mm spiral upcut or spiral compress
 
 ### 2.3 Speeds & Passes
 
-Previous CNC machining of Wikihouse parts has required 2-3 passes. However different machines will do the job at different speeds, and this matters, because this is the potential bottleneck. Assume you’ll need 5-7 sheets per m2 of floor area and approx 30 mins per sheet).
+Previous CNC machining of Wikihouse parts have required 2-3 passes. However different machines will do the job at different speeds, and this matters, because this is the potential bottleneck. Assume you’ll need 5-7 sheets per m2 of floor area and approx 30 mins per sheet).
