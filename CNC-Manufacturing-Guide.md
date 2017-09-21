@@ -10,6 +10,8 @@ A local CNC workshop will be able to offer expertise and guidance, but to help h
 
 Currently Wren parts can be 'unpacked' and prepared using desktop CAD software. Parts can be laid out onto cutting files manually using a variety of either proprietary software such as Sketchup (you will need sketchup pro to export a dxf file) or Rhino 3D, or freeware like FreeCAD or OpenCAD. Specialist Wikihouse tools to make this process far easier and accessible are currently in development on the Buildx platform.
 
+### 1.1 CAD File Setup
+
 Check the guide cutting file (.dxf) in one of the project repositories (ie. Microhouse), to for an example of the typical layer names etc. In fact you might want to use it as a template. The usual CAD layer format is:
 
 - DONOTCUT: Information for instruction purposes only
@@ -27,7 +29,7 @@ Check the guide cutting file (.dxf) in one of the project repositories (ie. Micr
 - 5_ANYTOOL_9MMDEEP_INSIDE: To 'Half-rout' engrave out area within lines, to 9mm depth
 
 
-### 1.1 Tolerances
+### 1.2 Tolerances
 
 Parts need to be ‘offset’, to give the structure some tolerance. Without these tolerances, the frame will be almost impossible to assemble. While Wren parts are produced for 18.0mm structural plywood, the actual thickness of this material can vary from batch to batch between 17.1mm and 18.1mm, or sometimes more. The best method is to measure your material accurately first with calipers to check the variation in thickness. It's most likely you'll need to apply tolerances (offsets) to the individual parts to ensure the slots and connections are only slightly larger (between 0.25 and 0.5mm) than the material thickness.
 
