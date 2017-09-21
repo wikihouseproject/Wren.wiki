@@ -8,6 +8,34 @@ Wikihouse parts are transformed into 2D profiles and nested onto 2440mm x 1220mm
 
 A local CNC workshop will be able to offer expertise and guidance, but to help here is a quick guide:
 
+## 0. Preparing Cutting files
+
+Currently Wren parts can be 'unpacked' and prepared using desktop CAD software. Parts can be laid out onto cutting files manually using a variety of either proprietary software such as Sketchup (you will need sketchup pro to export a dxf file) or Rhino 3D, or freeware like FreeCAD or OpenCAD. Specialist Wikihouse tools to make this process far easier and accessible are currently in development on the Buildx platform.
+
+Check the guide cutting file (.dxf) in one of the project repositories (ie. Microhouse), to for an example of the typical layer names etc. In fact you might want to use it as a template. The usual format is:
+
+Layer Information:
+
+- DONOTCUT: Information for instruction purposes only
+
+- 0_SHEET_SPRUCEPLY_2440X1220X18: Plywood material boundary for reference
+
+- 1_ANYTOOL_1MMDEEP_LABELS: Text labels, convert to curves and engrave at 1mm depth
+
+- 2_ANYTOOL_2MMCUTTHROUGH_SCREWHOLES: Markers for screws during construction. Drill through.
+
+- 3_ANYTOOL_CUTTHROUGH_INSIDE: Internal slots, cut through inside line
+
+- 4_ANYTOOL_CUTTHROUGH_OUTSIDE: External profile of parts, cut through outside line
+
+- 5_ANYTOOL_9MMDEEP_INSIDE: To 'Half-rout' engrave out area within lines, to 9mm depth
+
+### 1.1 Tolerances
+
+Parts need to be ‘offset’, to give the structure some tolerance. Without these tolerances, the frame will be almost impossible to assemble. As a general rule, outer edges of parts should be offset inwards by 0.25mm (to make the parts smaller). Slots in parts should be offset outwards by 0.5mm (to make the slots larger). However, this does not apply to the ‘crush’ holes for spacers, which need to be tight.
+
+Always cut a test piece first with the material and the machine you are going to use, and adjust the tolerances accordingly. It should be reasonably easy to assemble, but tight when assembled. You can download a 
+
 
 ## 1. CNC Routers
 
