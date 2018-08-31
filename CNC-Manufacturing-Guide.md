@@ -47,7 +47,7 @@ WikiHouse parts can be cut on any 3-axis (or more) 4x8’ (2440mm x 1220mm) CNC 
 
 ### 2.2 Router Cutting Bits
 
-Past projects have specified between 3mm and 6mm spiral upcut or spiral compression design bits (combo of up-cut and down-cut). Straight cutter bits can also be used, but tend to be slightly slower than spiral bits. Use a test piece to find which cutting bit works for you.
+Past projects have specified between 6mm and 10mm spiral upcut or spiral compression design bits (combo of up-cut and down-cut). Straight cutter bits can also be used, but tend to be slightly slower than spiral bits. Use a test piece to find which cutting bit works for you.
 
 ### 2.3 Speeds & Passes
 
